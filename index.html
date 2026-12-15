@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f8f6ef">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Parola pronta">
+<meta name="robots" content="noindex,nofollow">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Parola pronta · Allenati a parlare</title>
+<style>
+:root{--ink:#123b38;--muted:#526864;--orange:#b4431d;--paper:#f8f6ef;--line:#d6ded5;--mint:#e2eee4;--sun:#ffab70;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink);background:var(--paper);font-size:16px}
+*{box-sizing:border-box}body{margin:0;-webkit-text-size-adjust:100%;padding:env(safe-area-inset-top) 0 calc(98px + env(safe-area-inset-bottom));line-height:1.45}button,select,input{font:inherit;color:inherit}button,select,summary{cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}button{border:none;background:none;min-height:44px;font-weight:600;padding:8px}button:active{transform:translateY(1px)}:focus-visible{outline:3px solid #d98352;outline-offset:3px}
+header,main,.dock>div,.warning{width:min(100%,570px);margin:auto;padding-inline:clamp(16px,5vw,25px)}
+header,.row,.brand,button,.tag,nav>div{display:flex;align-items:center;gap:9px}header,.row{justify-content:space-between}header{padding-block:19px 13px}.brand{font:bold 23px Georgia,serif;letter-spacing:-.9px}.brand svg{width:37px;height:36px}.circle{border:1px solid #cbd6cc;border-radius:50%;width:44px}
+svg.i{width:21px;height:21px;flex-shrink:0;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}button{justify-content:center}h1,h2,h3,p{margin:0}h1,h2,.phrase,.big{font-family:Georgia,"Times New Roman",serif;font-weight:normal;line-height:1.1;letter-spacing:-.035em;text-wrap:pretty}h1{font-size:clamp(32px,8.7vw,42px);margin:14px 0 10px}h2{font-size:29px}h3{font-size:17px}.sub{color:var(--muted);font-size:.92rem}.label{font-size:.7rem;letter-spacing:.13em;text-transform:uppercase;font-weight:750}.rust{color:var(--orange)}.progress{display:flex;gap:5px;margin:6px 0 14px}.progress span{height:5px;background:#dce4dc;flex:1;border-radius:20px}.progress .past{background:var(--ink)}.progress .now{background:#e67642}
+.bar{font-size:.84rem;font-weight:600}.bar button{font-size:.86rem;min-height:40px;padding:4px 0 4px 10px}.bar svg.i{width:17px}.card{background:#fffefa;border:1px solid #d9e0d6;border-radius:23px;overflow:hidden;box-shadow:0 6px 18px #21382606}.land{position:relative;background:#b9daca}.land>svg{display:block;width:100%;height:clamp(96px,29vw,140px)}.tag{position:absolute;top:14px;left:16px;border-radius:22px;background:#fffef5f5;font-weight:650;font-size:.81rem;padding:6px 12px}.tag:before{content:"";width:7px;height:7px;border-radius:50%;background:#db6538}
+.inside{padding:clamp(17px,5vw,26px)}.inside p+.phrase,.phrase{font-size:clamp(24px,6.6vw,32px);line-height:1.19;margin:12px 0}.scene{font-size:1.08rem;line-height:1.42;text-wrap:pretty}.strike{color:#995032;text-decoration:line-through;text-decoration-thickness:1.5px}.prompt{padding-top:14px;border-top:1px solid var(--line);font-size:.95rem;display:flex;gap:10px;align-items:center}.prompt svg{color:var(--orange)}.primary,.outline{width:100%;border-radius:16px;min-height:56px;padding:13px 15px;font-size:1.04rem;gap:10px}.primary{background:var(--ink);color:#fffefa}.primary svg{color:#ffc096}.outline{border:1px solid #b5c8bb;background:#fffefa}.actions{display:grid;gap:9px;margin-top:16px}.less{color:var(--muted);font-size:.91rem;min-height:46px}.less svg.i{width:18px}.banner{padding:16px 18px;background:var(--mint);border-radius:17px;margin-top:15px}.banner p+p,.card p+p{margin-top:7px}.banner .label{margin-bottom:6px}.banner button{padding:8px 0 0}.dock{position:fixed;bottom:0;left:0;right:0;background:#fffefaf7;border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom);z-index:5;backdrop-filter:blur(16px)}nav>div{justify-content:space-around}nav button{flex-direction:column;gap:2px;min-height:68px;font-size:.74rem;flex:1;color:#586e68;position:relative}nav button[aria-current=page]{color:var(--ink);font-weight:bold}nav button[aria-current=page]:before{content:"";position:absolute;top:0;width:40px;height:3px;background:#cc5933;border-radius:0 0 6px 6px}
+.answer{margin-top:10px}.answer .phrase{margin-top:8px}.big{font-size:clamp(32px,9vw,44px);overflow-wrap:anywhere}.contrast{margin-top:16px;padding-top:13px;border-top:1px solid var(--line);font-size:.96rem}.rate{display:grid;grid-template-columns:repeat(3,1fr);margin-top:9px;gap:7px}.rate button{border:1px solid var(--line);border-radius:14px;min-height:67px;padding:10px 4px;line-height:1.22;background:#fffefa;font-size:.9rem}.rate button:nth-child(2){background:var(--mint)}.rate button:last-child{background:var(--ink);color:white}.section{margin:21px 0 10px}.list{display:grid;gap:10px;margin:15px 0}.word{display:flex;align-items:center;justify-content:space-between;gap:6px;text-align:left;width:100%;border:1px solid var(--line);border-radius:15px;padding:13px 15px;background:#fffefa}.word strong{font:normal 1.4rem Georgia,serif;letter-spacing:-.02em;overflow-wrap:anywhere}.word small{display:block;color:var(--muted);font-size:.83rem;margin-top:3px}.word svg{color:#637970}.form{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}input,select{background:#fffefa;border:1px solid #b7c9bd;border-radius:13px;min-height:47px;padding:10px 12px;max-width:100%;width:100%}.form select{flex:1;min-width:120px}.done{display:flex;align-items:center;gap:10px;justify-content:space-between}.done button{font-size:.86rem}.count{font:normal 34px Georgia,serif}.metrics{display:grid;grid-template-columns:1fr 1fr;gap:10px}.metrics div{background:#fffefa;border:1px solid var(--line);border-radius:17px;padding:15px}.metrics small{display:block}.fine{margin:18px 0;color:var(--muted);font-size:.85rem}.how p{margin:12px 0}.hint{margin-top:12px;text-align:center;color:var(--orange)}.timer{height:5px;border-radius:5px;background:#e6e9e3;overflow:hidden;margin:13px 0}.timer div{height:100%;background:#c75428;transition:width .15s linear}.warning{font-size:.83rem;color:var(--orange)}.spacer{height:10px}.pin{background:#ffead6}.status{font-weight:600;color:#256056;font-size:.82rem}.icontext{display:flex;align-items:center;gap:8px}main:focus{outline:none}.back{padding-left:0}.back svg{transform:rotate(180deg)}.hide{display:none}strong{font-weight:650}
+@media(max-height:710px){header{padding-block:9px 5px}.land>svg{height:80px}.inside{padding:16px}nav button{min-height:59px}h1{margin-top:8px;font-size:31px}.progress{margin-bottom:9px}.actions{margin-top:11px;gap:3px}.primary{min-height:50px}.scene{font-size:1rem}}
+@media(min-width:740px){body{padding-top:18px}.dock{max-width:540px;left:50%;transform:translateX(-50%);bottom:14px;border-radius:24px;border:1px solid var(--line);box-shadow:0 10px 40px #13342d12}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header><div class="brand"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M5 33L6 25A16 16 0 1 1 15 34Z" fill="#123b38"/><path d="M12 17v4m5-9v14m5-11v8m5-13v16" stroke="#fff9ef" stroke-width="2.8" stroke-linecap="round"/><circle cx="32.5" cy="31" r="6.5" fill="#f58951"/></svg>Parola pronta</div><button id="info" class="circle" aria-label="Come funziona"></button></header>
+<div class="warning" id="warning" role="status"></div>
+<main id="app" tabindex="-1"><noscript>Apri il sito in un browser con JavaScript attivo.</noscript></main>
+<nav class="dock" aria-label="Sezioni"><div id="nav"></div></nav>
+<script>
+'use strict';
+// aggettivo | tema | espressione generica | scena | frase | seconda scena | frase | sfumatura
+const rows=`suggestivo|Luoghi|bello|Scendi al lago all’alba. C’è un velo di nebbia, non si sente un motore e ti sembra di essere in un film.|Il lago a quell’ora è davvero suggestivo.|Di sera illuminano soltanto gli archi del cortile. Racconta a un amico che effetto ti ha fatto.|Di notte quel cortile diventa suggestivo.|Suggestivo evoca emozioni o immagini. Se ti colpisce soprattutto la tranquillità, puoi dire «riposante».
+evasivo|Dialoghi|strano|Gli chiedi quanto costa. Ti racconta per dieci minuti quanto sia valido il prodotto, senza darti un prezzo.|Sul prezzo è stato evasivo.|Chiedi se verrà a cena. Ti risponde parlando di quanto è piena la sua settimana.|Mi ha dato una risposta evasiva.|Chi è vago dà pochi dettagli. Chi è evasivo sembra voler evitare proprio la domanda.
+avvincente|Impressioni|interessante|Metti su una serie per dieci minuti. Quando guardi l’ora hai già visto tre puntate.|È una serie avvincente: ho fatto le due.|Hai seguito una finale fino all’ultimo punto, anche se non tifavi per nessuno.|È stata una finale avvincente.|Avvincente ti tiene incollato. Intrigante accende la curiosità, anche solo all’inizio.
+premuroso|Persone|gentile|Arrivi tardi in albergo. Senza che tu lo chieda, il gestore ti ha tenuto da parte la cena.|Il gestore è stato davvero premuroso.|Una collega sa che hai una visita importante. Ti scrive per sapere com’è andata e si offre di coprirti il turno.|È stata molto premurosa con me.|Cortese riguarda i modi. Premuroso dice che qualcuno ha avuto cura di te.
+macchinoso|Lavoro|complicato|Per cambiare indirizzo devi stampare un foglio, firmarlo, scansionarlo e caricarlo in due sezioni diverse.|Cambiare indirizzo è macchinoso.|Per aprire il tavolo devi togliere quattro viti, girare il piano e rimetterle tutte.|Il sistema di apertura è macchinoso.|Complesso può esserlo per natura. Macchinoso suggerisce passaggi inutili o poco pratici.
+lapidario|Dialoghi|breve|Dopo un’ora di discussione la direttrice ha detto solo: «Non se ne parla». Come descrivi la risposta?|La risposta è stata lapidaria.|Gli chiedi un parere sul progetto. «Da rifare.» E chiude il computer.|È stato lapidario: «Da rifare».|Sintetico dice molto in poco spazio. Lapidario è anche netto, quasi definitivo.
+farraginoso|Lavoro|poco chiaro|Una relazione salta dal preventivo alle scadenze, torna ai prezzi e finisce con tre note che smentiscono il resto.|Il testo è farraginoso. Mi sono perso a metà.|Ti spiegano le regole del torneo infilando eccezioni dentro altre eccezioni.|La spiegazione era piuttosto farraginosa.|Farraginoso è intricato e mal organizzato. Prolisso significa che si dilunga troppo.
+discreto|Persone|bravo|Il cameriere nota che volete parlare in privato. Rimane disponibile ma non interrompe mai.|Il cameriere è stato molto discreto.|Una vicina ti dà una mano in un momento difficile senza raccontarlo a nessuno.|È stata discreta, non l’ha detto in giro.|Qui discreto significa rispettoso della riservatezza. «Un risultato discreto» significa invece abbastanza buono.
+austero|Luoghi|semplice|Pietra nuda, un tavolo di legno e finestre alte. La stanza è spoglia, ma ha una certa solennità.|È un ambiente austero, quasi monastico.|La facciata del tribunale è imponente, senza un fregio né una decorazione.|La facciata è austera.|Sobrio è privo di eccessi. Austero aggiunge una nota di severità.
+stucchevole|Impressioni|esagerato|Nel finale del film si abbracciano tutti, parte il violino e arrivano tre dichiarazioni d’amore di fila.|Ho trovato il finale stucchevole.|Il primo boccone del dolce è piacevole. Al terzo, tra glassa e sciroppo, non ce la fai più.|Dopo un po’ quel dolce diventa stucchevole.|Stucchevole stanca per eccesso di dolcezza o sentimentalismo. Retorico insiste su frasi a effetto.
+calzante|Dialoghi|giusto|Un’amica paragona il progetto a una casa a cui manca il tetto. In un attimo capisci cosa non funziona.|Mi sembra un paragone calzante.|L’insegnante cita proprio il caso che spiega alla perfezione la tua obiezione.|Ha scelto un esempio calzante.|Pertinente è in tema. Calzante si adatta con particolare precisione.
+lungimirante|Lavoro|intelligente|Anni fa la società ha comprato il terreno a fianco. Oggi è l’unico spazio in cui potrebbe espandersi.|Comprare quel terreno è stata una scelta lungimirante.|Il comune ha piantato alberi lungo le strade quando nessuno pensava ancora alle estati così calde.|Quel sindaco è stato lungimirante.|Prudente evita un rischio. Lungimirante anticipa le esigenze di domani.
+schivo|Persone|timido|È a suo agio con tutti, ma quando arrivano le telecamere lascia subito la scena agli altri.|È schivo, non ama stare al centro dell’attenzione.|Una scrittrice apprezzata rifiuta i premi e preferisce una cena con pochi amici alle feste.|È una persona schiva.|Timido suggerisce imbarazzo. Schivo può essere chi sceglie di stare in disparte.
+arioso|Luoghi|grande|Il soggiorno ha soffitti alti e finestre su due lati. Anche con i mobili dà un senso di respiro.|È un soggiorno arioso.|L’appartamento ha pochi metri quadrati ma pareti chiare, vetrate e nessun corridoio.|La casa è piccola ma ariosa.|Spazioso indica spazio disponibile. Arioso riguarda anche la sensazione di apertura e luce.
+appagante|Impressioni|bello|Dopo mesi di tentativi chiudi il percorso senza errori. La fatica c’è, ma senti che ne è valsa la pena.|È stato davvero appagante riuscirci.|Hai insegnato a un amico a sciare. Vederlo fare la sua prima curva da solo ti dà una soddisfazione profonda.|Insegnare è più appagante di quanto pensassi.|Divertente ti fa passare un bel momento. Appagante dà soddisfazione, spesso dopo un impegno.
+perentorio|Dialoghi|deciso|Il messaggio dice: «Lo voglio sulla mia scrivania entro le sei». Non ammette discussioni.|Ha usato un tono perentorio.|L’organizzatore dice che dopo mezzogiorno non accetterà nessuno, senza eccezioni.|È stato perentorio sull’orario.|Fermo è risoluto. Perentorio toglie spazio a una replica.
+aleatorio|Lavoro|incerto|Il guadagno dipende dal meteo, dai permessi e da un contributo non ancora approvato. Puoi davvero contarci?|Per adesso quel guadagno è troppo aleatorio.|Senza prenotazione devi sperare che qualcuno disdica proprio mentre arrivi.|Trovare posto così è piuttosto aleatorio.|Aleatorio dipende molto dal caso o da fattori imprevedibili. Nel parlato puoi dire anche «è un terno al lotto».
+affabile|Persone|simpatico|Non lo avevi mai visto, ma dopo pochi minuti ti parlava con una cordialità che ti ha messo a tuo agio.|È un tipo affabile, ci si parla volentieri.|La professoressa saluta i nuovi arrivati e conversa con loro senza far pesare il suo ruolo.|L’ho trovata molto affabile.|Affabile è cordiale e facile da avvicinare. Espansivo mostra apertamente i propri sentimenti.
+angusto|Luoghi|piccolo|Nel corridoio dell’albergo devi metterti di lato per incrociare chi arriva con la valigia.|È un corridoio angusto.|In cabina il soffitto è basso e tra il letto e la porta non c’è spazio per girarsi.|La cabina era davvero angusta.|Raccolto può essere piccolo e piacevole. Angusto fa sentire la mancanza di spazio.
+struggente|Impressioni|triste|Ritrovi un video di famiglia. Ti fa sorridere e insieme ti prende una nostalgia che quasi fa male.|Rivedere quelle immagini è stato struggente.|Il concerto finisce con una melodia che ti stringe il cuore anche se non ne capisci le parole.|L’ultima canzone era struggente.|Malinconico è velato di tristezza. Struggente coinvolge con un’intensità quasi dolorosa.
+allusivo|Dialoghi|strano|A cena dice: «Qualcuno qui sa bene come sono andate le cose». Non fa nomi ma tutti guardano la stessa persona.|Ha fatto un commento allusivo.|Invece di parlarti della promozione, ti chiede se hai già scelto i mobili per l’ufficio nuovo.|Mi ha fatto una domanda allusiva.|Allusivo suggerisce senza dire. Insinuante lascia intendere qualcosa di solito poco lusinghiero.
+oneroso|Lavoro|caro|Il prezzo d’acquisto sembra accessibile, ma tra manutenzione e assicurazione ogni anno spendi una fortuna.|Mantenere quella barca è oneroso.|Il nuovo incarico richiede tre viaggi a settimana e quasi tutte le sere libere.|È un impegno oneroso anche in termini di tempo.|Costoso riguarda soprattutto i soldi. Oneroso mette l’accento sul peso da sostenere.
+intraprendente|Persone|bravo|Appena arrivata in città, senza conoscere nessuno, ha trovato uno spazio e organizzato il primo evento.|È davvero intraprendente.|Quando il torneo è saltato, lui ha chiamato altri tre circoli e ha trovato una sede alternativa.|È un ragazzo intraprendente.|Operoso si dà da fare. Intraprendente prende l’iniziativa e apre nuove possibilità.
+raccolto|Luoghi|carino|Ci sono solo sei tavoli, luci basse e abbastanza silenzio per parlare senza alzare la voce.|È un posto raccolto, perfetto per due.|Il piccolo teatro ti fa sentire vicino agli attori anche dall’ultima fila.|La sala è raccolta, si sta benissimo.|Accogliente mette a proprio agio. Raccolto sottolinea l’intimità dello spazio.
+spiazzante|Impressioni|strano|Ti aspettavi una critica e invece il capo ti chiede di presentare il lavoro all’intera società. Per un istante non sai che dire.|È stata una richiesta spiazzante.|Nel mezzo di una scena drammatica il protagonista si mette a ridere. Ti lascia senza punti di riferimento.|Quella risata è stata spiazzante.|Inatteso arriva di sorpresa. Spiazzante ti costringe anche a riorientarti.
+incisivo|Dialoghi|forte|In trenta secondi ha detto esattamente cosa non funziona. Alla fine della riunione tutti ricordano il suo intervento.|Ha fatto un intervento incisivo.|Con quattro parole il titolo riassume il problema e ti rimane in testa.|Quel titolo è incisivo.|Conciso è breve. Incisivo lascia il segno.
+capillare|Lavoro|completo|Il servizio arriva in ogni frazione, anche dove abitano solo poche famiglie.|Hanno una rete di distribuzione capillare.|Prima del voto hanno parlato con gli abitanti strada per strada, condominio per condominio.|Hanno fatto un lavoro capillare sul territorio.|Diffuso è presente in molti posti. Capillare arriva fino alle diramazioni più piccole.
+riottoso|Persone|difficile|Ogni volta che proponi di cambiare turno lui protesta e si oppone, anche quando il cambio gli converrebbe.|È sempre riottoso quando si parla di cambiare turni.|La squadra si ribella a ogni regola del nuovo allenatore.|È una squadra riottosa, non accetta imposizioni.|Restio esita o non ha voglia. Riottoso oppone resistenza in modo più aperto.
+impervio|Luoghi|difficile|Il sentiero sale tra rocce smosse e tornanti stretti. In alcuni punti devi aiutarti con le mani.|L’ultimo tratto è impervio.|Per arrivare alla caletta devi scendere lungo una parete piena di sassi e radici.|La discesa è impervia.|Ripido indica la pendenza. Impervio aggiunge gli ostacoli che rendono difficile il passaggio.
+deludente|Impressioni|brutto|Ti avevano promesso il miglior concerto dell’anno. Non era terribile, però ti aspettavi molto di più.|Rispetto alle attese è stato deludente.|Ti aspettavi un grande salto di qualità dall’aggiornamento. È cambiato solo il colore dei tasti.|Ho trovato l’aggiornamento deludente.|Mediocre giudica la qualità. Deludente misura la distanza dalle aspettative.
+conciliante|Dialoghi|gentile|Dopo una lite ti telefona e dice: «Vediamo come venirci incontro». Che tono ha usato?|Questa volta aveva un tono conciliante.|Due soci non si parlano più. La terza propone un compromesso che salva la faccia a entrambi.|Ha avuto un atteggiamento conciliante.|Accondiscendente tende a cedere. Conciliante cerca di ricomporre un contrasto.
+velleitario|Lavoro|ambizioso|Vogliono aprire venti negozi in un mese ma non hanno ancora né fondi né personale.|Mi sembra un piano velleitario.|Vuole correre la maratona tra dieci giorni e non è mai andato oltre i due chilometri.|Con così poco allenamento il tentativo mi pare velleitario.|Ambizioso punta in alto. Velleitario è una critica: mancano i mezzi per riuscirci.
+saccente|Persone|antipatico|Ti corregge su ogni dettaglio e ti spiega il tuo mestiere come se avesse tutte le risposte.|L’ho trovato un po’ saccente.|Durante la cena ha trasformato ogni domanda in una lezione non richiesta.|A tavola ha avuto un tono saccente.|Competente ne sa molto. Saccente ostenta quello che sa e tratta gli altri dall’alto in basso.
+defilato|Luoghi|tranquillo|La casa è a tre minuti dalla piazza, ma resta dietro un giardino e dalla strada quasi non la vedi.|È in una posizione defilata, pur essendo in centro.|Al ristorante scegli un tavolo lontano dal passaggio dei camerieri, in un angolo.|Preferisco quel tavolo più defilato.|Isolato suggerisce distanza. Defilato significa fuori vista o fuori dal passaggio.
+esilarante|Impressioni|divertente|Il racconto del viaggio è così comico che devi fermarlo perché ti manca il fiato dal ridere.|Il racconto del suo viaggio è esilarante.|In teatro un attore improvvisa e persino gli altri in scena scoppiano a ridere.|È stata una scena esilarante.|Spiritoso fa sorridere per l’arguzia. Esilarante provoca grandi risate.
+equivoco|Dialoghi|poco chiaro|Leggi «ci vediamo venerdì prossimo». Uno pensa a dopodomani e l’altro alla settimana dopo.|Il messaggio era equivoco.|Il cartello sembra dire sia che puoi entrare dopo le otto sia che devi uscire entro le otto.|L’indicazione è equivoca.|Un testo oscuro si capisce a fatica. Equivoco si presta a interpretazioni diverse.
+opinabile|Lavoro|discutibile|Un socio sostiene che basta alzare i prezzi per migliorare il servizio. Non è un fatto dimostrato e tu non sei convinto.|Che basti alzare i prezzi mi sembra opinabile.|Un critico presenta la sua classifica dei dieci migliori film come una verità assoluta.|Quella classifica è piuttosto opinabile.|Opinabile ammette altri giudizi. Infondata è un’obiezione più forte: mancano le basi.
+accorto|Persone|intelligente|Prima di dare la caparra si fa mettere per iscritto cosa succede se il permesso non arriva.|È stato accorto a chiederlo prima di pagare.|La guida nota che cambia il vento e accorcia l’escursione prima che arrivi il temporale.|È stata una guida accorta.|Prudente evita rischi. Accorto coglie un dettaglio e sa regolarsi di conseguenza.
+ameno|Luoghi|bello|Un borgo tra prati e colline, un ruscello e una passeggiata all’ombra. Descrivilo con una parola un po’ più ricercata.|È un borgo ameno, ci tornerei volentieri.|Il rifugio si affaccia su una valle verde e tranquilla, piacevole da guardare.|Il rifugio è in una posizione amena.|Ameno si usa per un paesaggio piacevole e sereno. Nel parlato informale «incantevole» può suonare più spontaneo.
+effimero|Impressioni|breve|Per tre giorni tutti parlano di quel locale. Una settimana dopo nessuno si ricorda più come si chiama.|Ha avuto un successo effimero.|Comprare il telefono nuovo ti dà una gioia che svanisce già mentre lo configuri.|È stata una soddisfazione effimera.|Effimero sottolinea quanto poco resta di qualcosa. Passeggero è più neutro.`;
+const deck=rows.split('\n').map(line=>{const [w,cat,base,a,b,c,d,why]=line.split('|');return {w,cat,base,q:[a,c],ex:[b,d],why}});
+const icons={info:'M12 11v6m0-10v.3 M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0',wave:'M3 10v4m4-8v12m5-15v18m5-14v10m4-7v4',book:'M12 6Q8 3 2 5v14q6-2 10 1 4-3 10-1V5q-6-2-10 1v14',check:'M5 12l4 4L19 6',bubble:'M5 18l-2 4 6-2a10 9 0 1 0-4-2Z',arrow:'M3 12h17m-7-7 7 7-7 7',time:'M12 7v5l3 2M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0',hint:'M8 16c0-3-3-3-3-8a7 7 0 0 1 14 0c0 5-3 5-3 8ZM9 20h6m-5 3h4',star:'M6 3h12v18l-6-4-6 4Z'};
+const icon=k=>`<svg aria-hidden="true" viewBox="0 0 24 24" class="i"><path d="${icons[k]}"/></svg>`;
+const art=`<svg aria-hidden="true" viewBox="0 0 400 124" preserveAspectRatio="xMidYMax slice"><rect width="400" height="124" fill="#dbe9df"/><circle cx="296" cy="55" r="37" fill="#fb995c"/><path fill="#94c2b6" d="M0 64Q66 85 146 56T275 63Q330 77 400 35V124H0"/><path d="M0 51Q76 59 150 78T334 80L400 55V124H0" fill="#54988a"/><path d="M0 85Q54 66 138 77T301 77Q352 59 400 64V124H0" fill="#28665d"/><path d="M0 86H400V124H0Z" fill="#a8d1c2"/><path d="M244 88h82m-69 4h52m-45 5h56m-45 5h40m-50 7h30m-21 6h13" stroke="#fbe1b1" stroke-width="2"/><path d="M160 102h53l-9 5h-35Z" fill="#173f3b"/><path d="M189 56v43h-25Z" fill="#fffbed"/><path d="M192 70l16 29h-16Z" fill="#f67542"/><path d="M136 111h60m-35 5h49M27 92h75m209 12h52" stroke="#e8f4e3" stroke-width="1.7"/><path d="M206 33q5-4 9 0 2-6 8-7m8 16q5-3 8 0 3-5 7-5" fill="none" stroke="#18423c" stroke-width="2" stroke-linecap="round"/><path d="M0 77q45 8 64 28l62 19H0M400 87q-28 1-51 26l-34 11h85" fill="#173f3b"/><path d="M17 104q-3-89 7-43t2 43M37 110q-2-92 6-49t3 49m324 0q1-115 9-69t0 68m5 1q-3-94 6-59t0 54" fill="#173f3b"/></svg>`;
+const app=document.querySelector('#app'),nav=document.querySelector('#nav'),key='parolapronta.it.v1';
+const day=()=>{const d=new Date();return Math.floor(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())/86400000)};
+let state={log:{},goal:null,clock:false,run:null},view='train',search='',section='',filter='',tick,help=false,showHint=false;
+function warn(){document.querySelector('#warning').textContent='Il browser non salva i dati. Puoi allenarti, ma i progressi andranno persi alla chiusura.'}
+try{const old=JSON.parse(localStorage.getItem(key));if(old)state=old}catch{warn()}
+const save=()=>{try{localStorage.setItem(key,JSON.stringify(state))}catch{warn()}};
+const stat=i=>state.log[deck[i].w]||{n:0,level:0,due:0,used:0};
+const button=(txt,act,cls='primary')=>`<button class="${cls}" data-a="${act}">${txt}</button>`;
+const shuffle=a=>{for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+function start(only=null){
+ let pool=shuffle(deck.map((_,i)=>i));
+ const rank=i=>!stat(i).n?1:stat(i).due<=day()?0:2;
+ pool.sort((i,j)=>rank(i)-rank(j)||stat(i).due-stat(j).due);
+ if(!Object.keys(state.log).length&&only===null)pool=[0,1,2,3,4];
+ const ids=only===null?pool.slice(0,5):[only];
+ state.run={ids,answers:[],phase:'ask',hinted:false};save()
+}
+function current(){const r=state.run, i=r.ids[r.answers.length];return [r,i,deck[i],stat(i).n%2]}
+function bar(r){const j=r.answers.length;return `<div class="row bar"><span>${j===r.ids.length-1&&j===5?'Cambio di scena':`Scena ${j+1} di ${r.ids.length}`}</span>${button(icon('time')+(state.clock?'6 secondi':'Senza tempo'),'clock','')}</div><div class="progress">${r.ids.map((_,k)=>`<span class="${k===j?'now':k<j?'past':''}"></span>`).join('')}</div>`}
+function train(){
+ if(!state.run)start();
+ const r=state.run;if(r.phase==='done')return end(r);
+ const [,i,x,t]=current();
+ if(r.phase==='answer')return `<div class="row"><span class="label rust">Una possibilità</span>${button(icon('star')+(state.goal===i?'Scelta per oggi':'Usa oggi'),'goal:'+i,'less')}</div>
+ <div class="card inside answer"><div class="big">${x.w}</div><p class="phrase">«${x.ex[t]}»</p><p class="contrast">${x.why}</p></div>
+ <div class="banner"><h3 class="icontext">${icon('wave')} Adesso fallo tuo</h3><p>Usa «${x.w}» in una frase su qualcosa che ti è successo. Dilla senza leggere l’esempio.</p></div>
+ <h3 class="section">Prima di vedere l’esempio…</h3><p class="sub">Ti era venuto un aggettivo preciso${r.hinted?' prima dell’indizio':''}? Va bene anche uno diverso.</p><div class="rate">${button('Non mi<br>veniva','score:0','')}${button('Ci ho<br>pensato','score:1','')}${button('Subito','score:2','')}</div>${button('Rileggi la scena','again','less back')}`;
+ const retry=r.answers.length===5;
+ return bar(r)+`<div class="card"><div class="land">${art}<span class="tag">${x.cat}</span></div><div class="inside">
+ <div class="label rust">${retry?'Riprovaci in un altro contesto':t?'Un’altra situazione':'Immagina la scena'}</div>
+ <h1>Come lo diresti?</h1><p class="scene">${x.q[t]}</p>
+ <p class="phrase">${retry?'Ritrova la parola di prima.':`Senza dire <span class="strike">«${x.base}»</span>.`}</p>
+ <div class="prompt">${icon('wave')}<span>Rispondi a voce con una frase intera.</span></div>
+ ${state.clock?'<div class="timer"><div id="fill"></div></div><p id="count" class="sub">Avvia il tempo quando vuoi.</p>':''}</div></div>
+ ${showHint?`<p class="hint">Un’idea inizia per «${x.w.slice(0,2)}…»</p>`:''}
+ <div class="actions">${state.clock?button(icon('time')+'Via, 6 secondi','timer','outline'):''}${button('Confronta la tua frase '+icon('arrow'),'answer')}${!showHint?button(icon('hint')+'Dammi un indizio','hint','less'):''}</div>
+ ${state.goal!==null&&!r.answers.length?goalCard():''}`
+}
+function rate(score){
+ const [r,i]=current(),s=stat(i);s.n++;const repeat=r.answers.find(a=>a.i===i);
+ if(!repeat||score<2){
+  s.level=score===2?Math.min(s.level+1,5):0;
+  s.due=day()+(score===0&&!repeat?0:score<2?1:[0,2,4,8,16,30][s.level]);
+ }else if(s.due<=day())s.due=day()+1;
+ s.score=score;state.log[deck[i].w]=s;
+ r.answers.push({i,score});r.phase='ask';r.hinted=false;
+ if(r.answers.length===5&&r.ids.length===5){
+  const hardest=r.answers.slice().sort((a,b)=>a.score-b.score)[0];r.ids.push(hardest.i);
+ }
+ if(r.answers.length===r.ids.length){
+  r.phase='done';if(state.goal===null)state.goal=r.answers.slice().sort((a,b)=>a.score-b.score)[0].i;
+ }
+ save();showHint=false;draw()
+}
+function goalCard(){
+ const i=state.goal;if(i===null)return '';
+ const x=deck[i],used=stat(i).last===day();
+ return `<div class="banner pin"><div class="label rust">Nella prossima conversazione</div><h2>${x.w}</h2><p>${x.why}</p><p class="sub">Pensa a una persona con cui ti verrebbe naturale usarlo. Non forzarlo.</p>${button(icon('check')+(used?'Usato oggi · Annulla':'L’ho usato parlando'),'used:'+i,'')}</div>`
+}
+function end(r){
+ const many=r.answers.length>1, first=r.answers.slice(0,5),fast=first.filter(a=>a.score===2).length;
+ return `<div class="card"><div class="land">${art}</div><div class="inside"><p class="label rust">Giro completato</p><h1>Adesso, fuori di qui.</h1><p>${many?`In ${fast} scene su 5 hai trovato subito un aggettivo preciso. `:''}Scegline uno da usare oggi in una conversazione vera.</p></div></div>
+ ${goalCard()}<div class="list">${first.map(({i})=>button(`<span>${deck[i].w}</span>${state.goal===i?icon('check'):'Scegli'}`,'goal:'+i,'word')).join('')}</div>${button('Un altro giro '+icon('arrow'),'new')}`
+}
+function library(){
+ const options=(xs,k)=>xs.map(([v,t])=>`<option value="${v}" ${k===v?'selected':''}>${t}</option>`).join('');
+ return `<h1>Il taccuino</h1><p class="sub">Cerca un aggettivo o parti da una parola che usi spesso, come «bello» o «strano».</p>
+ <div class="form"><input type="search" aria-label="Cerca nel taccuino" id="search" placeholder="Cerca una parola…"><select aria-label="Argomento" id="section">${options([['','Tutti i temi'],...Array.from(new Set(deck.map(x=>x.cat)),v=>[v,v])],section)}</select><select id="filter" aria-label="Progresso">${options([['','Tutte'],['due','Da ripassare'],['used','Usate parlando'],['seen','Già viste']],filter)}</select></div><div id="results"></div>`
+}
+function results(){
+ const ids=deck.map((_,i)=>i).filter(i=>{
+  const x=deck[i],s=stat(i);return (!section||section===x.cat)&&(!filter||({due:s.n&&s.due<=day(),used:s.used,seen:s.n})[filter])&&[x.w,x.base,x.why,...x.ex].join(' ').toLowerCase().includes(search.trim().toLowerCase())
+ }).sort((a,b)=>deck[a].w.localeCompare(deck[b].w,'it'));
+ document.querySelector('#results').innerHTML=`<div class="sub">${ids.length} ${ids.length===1?'aggettivo':'aggettivi'}</div><div class="list">${ids.map(i=>button(`<span><strong>${deck[i].w}</strong><small>${deck[i].cat} · invece di «${deck[i].base}»</small></span>${stat(i).used?icon('check'):''}${icon('arrow')}`,'show:'+i,'word')).join('')||'<p>Nessun risultato. Prova a cambiare i filtri.</p>'}</div>`
+}
+function detail(i){
+ const x=deck[i];return `${button(icon('arrow')+'Taccuino','library','back')}<div class="card inside"><div class="label rust">${x.cat}</div><h1>${x.w}</h1><p>${x.why}</p>${x.ex.map(t=>`<p class="phrase">«${t}»</p>`).join('')}</div><div class="actions">${button(state.goal===i?'Scelta per oggi ✓':'Scegli per oggi','goal:'+i)}${button(stat(i).last===day()?'Usato oggi · Annulla':'L’ho usato parlando','used:'+i,'outline')}${button('Allenati con questa parola','single:'+i,'less')}</div>`
+}
+function life(){
+ const used=deck.map((_,i)=>i).filter(i=>stat(i).used).sort((a,b)=>stat(b).last-stat(a).last);
+ return `<h1>Nel parlato</h1><p class="sub">Qui contano le parole che hai usato davvero, non le risposte agli esercizi.</p>${goalCard()||`<div class="banner"><p>Scegli una parola che vorresti usare nella prossima conversazione.</p>${button('Sfoglia il taccuino '+icon('arrow'),'library','')}</div>`}
+ <div class="section metrics"><div><span class="count">${used.length}</span><small>Aggettivi usati</small></div><div><span class="count">${Object.keys(state.log).filter(k=>state.log[k].n).length}</span><small>Aggettivi allenati</small></div></div>
+ ${button('Scegli dal taccuino '+icon('arrow'),'library','outline')}
+ <div class="list">${used.map(i=>button(`<span><strong>${deck[i].w}</strong><small>${stat(i).used} ${stat(i).used===1?'giorno':'giorni'} di utilizzo</small></span>${icon('arrow')}`,'show:'+i,'word')).join('')}</div><p class="fine">Ogni aggettivo conta una volta al giorno. I progressi restano in questo browser.</p>`
+}
+function guide(){return `<h1>Prima parla, poi guarda.</h1><div class="card inside how"><h3>01 · Dillo come a un amico</h3><p>Leggi la scena e rispondi a voce. Vuoi allenare la prontezza? Tocca «Senza tempo» e avvia i 6 secondi quando hai finito di leggere.</p><h3>02 · Cerca la sfumatura</h3><p>Non devi indovinare la parola del sito. Confronta il senso, poi fai una frase tua. Valuta quanto è stato facile trovare una parola precisa prima dell’aiuto.</p><h3>03 · Cambia contesto</h3><p>Dopo cinque scene riprovi una delle parole più difficili in una situazione diversa. Quelle che ti vengono subito tornano più avanti.</p><h3>04 · Portala con te</h3><p>Scegli un aggettivo e segna quando lo usi davvero. Una parola semplice, se dice esattamente quello che vuoi, va benissimo.</p></div><p class="fine">Nessun microfono, nessun account. Non registro né valuto la tua voce. I progressi si salvano solo in questo browser, se consentito.</p>${button('Ho capito','close')}`}
+function draw(){
+ clearInterval(tick);const active=view.startsWith('show:')?'library':view;
+ nav.innerHTML=[['train','wave','Allenati'],['library','book','Taccuino'],['life','bubble','Nel parlato']].map(([k,ic,t])=>`<button data-a="${k}" ${active===k?'aria-current="page"':''}>${icon(ic)}${t}</button>`).join('');
+ app.innerHTML=help?guide():view==='train'?train():view==='library'?library():view==='life'?life():detail(+view.split(':')[1]);
+ if(!help&&view==='library'){
+  const find=id=>document.getElementById(id);find('search').value=search;find('search').oninput=e=>{search=e.target.value;results()};find('section').onchange=e=>{section=e.target.value;results()};find('filter').onchange=e=>{filter=e.target.value;results()};results()
+ }
+ window.scrollTo(0,0);app.focus({preventScroll:true})
+}
+function clock(btn){
+ clearInterval(tick);let begin=performance.now();btn.textContent='Ricomincia';const update=()=>{const left=Math.max(0,6000-performance.now()-begin);document.querySelector('#fill').style.width=left/60+'%';document.querySelector('#count').textContent=left?Math.ceil(left/1000)+' s · Dillo a voce':'Tempo finito. Completa pure la frase.';if(!left)clearInterval(tick)};tick=setInterval(update,100);update()
+}
+document.querySelector('#info').innerHTML=icon('info');document.querySelector('#info').onclick=()=>{help=!help;draw()};
+document.addEventListener('click',e=>{
+ const b=e.target.closest('button[data-a]');if(!b)return;
+ const a=b.dataset.a,[k,v]=a.split(':'),i=+v;
+ if(k==='timer')return clock(b);
+ if(k==='score')return rate(i);
+ if(k==='hint'){state.run.hinted=true;save();showHint=true;draw();return}
+ if(k==='clock'){state.clock=!state.clock;save();draw();return}
+ if(k==='goal'){state.goal=i;save();if(view.startsWith('show:'))view='life';draw();return}
+ if(k==='used'){
+  const s=stat(i);if(s.last===day()){s.used--;s.last=s.prev??null}else{s.used++;s.prev=s.last;s.last=day()}state.log[deck[i].w]=s;save();draw();return
+ }
+ if(k==='single'){
+  if(state.run&&state.run.phase!=='done'&&state.run.answers.length&&!confirm('Sostituire il giro in corso? I progressi già segnati restano salvati.'))return;
+  start(i);view='train'
+ }else if(k==='answer'||k==='again'){state.run.phase=k==='again'?'ask':'answer';save()}
+ else if(k==='new'){start();view='train'}
+ else if(k!=='close'){view=a}
+ help=false;showHint=false;draw()
+});
+draw();
+</script>
+</body>
+</html>
